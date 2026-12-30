@@ -1,0 +1,17 @@
+ID,Event,Vulns,L,I,Owner,Treatment,Residual,Days,Controls
+RISK-01,Phishing,VULN-01+02,4,3,CISO,Mitigate,6,60,Email filtering and phishing simulations
+RISK-02,Ransomware,VULN-03+04,3,5,IT Director,Mitigate,8,90,Immutable backups + patching + EDR
+RISK-03,Executive spear-phishing,VULN-01+02,3,5,CISO,Mitigate,7,60,DMARC and executive coaching
+RISK-04,Insider exfiltration,VULN-05+06,2,5,CISO,Mitigate,5,120,DLP + UBA + access reviews
+RISK-05,Misdirected PII email,VULN-01,4,3,Compliance Officer,Mitigate,6,60,Email encryption + DLP + training
+RISK-06,Cloud misconfiguration,VULN-07,3,4,Cloud Architect,Mitigate,5,90,CSPM and compliance scanning
+RISK-07,Credential stuffing,VULN-08,4,3,Security Engineer,Mitigate,5,30,MFA + lockout + CAPTCHA
+RISK-08,DDoS,VULN-09,3,4,Network Manager,Transfer,6,60,DDoS service and cyber insurance
+RISK-09,Database failure,VULN-03,2,5,DBA Lead,Mitigate,4,90,Clustering and failover testing
+RISK-10,Flood,VULN-10,2,4,Facilities Manager,Accept,8,N/A,Annual review
+RISK-11,Lost laptop,VULN-11,3,4,IT Director,Mitigate,5,30,Disk encryption and remote wipe
+RISK-12,SQL injection,VULN-12,3,5,App Security Lead,Mitigate,6,90,WAF + code review + pentest
+RISK-13,Privilege abuse,VULN-05+13,2,5,IAM Manager,Mitigate,4,120,PAM and access reviews
+RISK-14,Vendor breach,VULN-14,3,4,Vendor Manager,Transfer/Mitigate,6,90,Vendor assessments and contracts
+RISK-15,Business email compromise,VULN-01+15,3,5,CFO,Mitigate,7,60,Callback verification and training
+RISK-16,Ransomware + data loss,VULN-03+04+11,2,5,CISO,Mitigate,5,120,3-2-1 backups and DR testing

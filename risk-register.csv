@@ -1,0 +1,17 @@
+ID,Event,Vulns,L,I,Owner,Treatment,Residual,Days,Controls,Score,Rating
+RISK-01,Phishing,VULN-01+02,4,3,CISO,Mitigate,6,60,Email filtering and phishing simulations,12,Medium
+RISK-02,Ransomware,VULN-03+04,3,5,IT Director,Mitigate,8,90,Immutable backups + patching + EDR,15,High
+RISK-03,Executive spear-phishing,VULN-01+02,3,5,CISO,Mitigate,7,60,DMARC and executive coaching,15,High
+RISK-04,Insider exfiltration,VULN-05+06,2,5,CISO,Mitigate,5,120,DLP + UBA + access reviews,10,Medium
+RISK-05,Misdirected PII email,VULN-01,4,3,Compliance Officer,Mitigate,6,60,Email encryption + DLP + training,12,Medium
+RISK-06,Cloud misconfiguration,VULN-07,3,4,Cloud Architect,Mitigate,5,90,CSPM and compliance scanning,12,Medium
+RISK-07,Credential stuffing,VULN-08,4,3,Security Engineer,Mitigate,5,30,MFA + lockout + CAPTCHA,12,Medium
+RISK-08,DDoS,VULN-09,3,4,Network Manager,Transfer,6,60,DDoS service and cyber insurance,12,Medium
+RISK-09,Database failure,VULN-03,2,5,DBA Lead,Mitigate,4,90,Clustering and failover testing,10,Medium
+RISK-10,Flood,VULN-10,2,4,Facilities Manager,Accept,8,N/A,Annual review,8,Low
+RISK-11,Lost laptop,VULN-11,3,4,IT Director,Mitigate,5,30,Disk encryption and remote wipe,12,Medium
+RISK-12,SQL injection,VULN-12,3,5,App Security Lead,Mitigate,6,90,WAF + code review + pentest,15,High
+RISK-13,Privilege abuse,VULN-05+13,2,5,IAM Manager,Mitigate,4,120,PAM and access reviews,10,Medium
+RISK-14,Vendor breach,VULN-14,3,4,Vendor Manager,Transfer/Mitigate,6,90,Vendor assessments and contracts,12,Medium
+RISK-15,Business email compromise,VULN-01+15,3,5,CFO,Mitigate,7,60,Callback verification and training,15,High
+RISK-16,Ransomware + data loss,VULN-03+04+11,2,5,CISO,Mitigate,5,120,3-2-1 backups and DR testing,10,Medium

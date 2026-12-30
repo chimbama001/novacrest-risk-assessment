@@ -1,0 +1,3 @@
+Name           ResourceGroup      Priority    SourcePortRanges    SourceAddressPrefixes    SourceASG    Access    Protocol    Direction    DestinationPortRanges    DestinationAddressPrefixes    DestinationASG
+-------------  -----------------  ----------  ------------------  -----------------------  -----------  --------  ----------  -----------  -----------------------  ----------------------------  ----------------
+Allow-RDP-Any  rg-novacrest-lab2  100         *                   Internet                 None         Allow     Tcp         Inbound      3389                     *                             None

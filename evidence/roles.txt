@@ -1,0 +1,39 @@
+Principal                                                  Role                                                        Scope
+---------------------------------------------------------  ----------------------------------------------------------  ---------------------------------------------------
+REDACTED-EMAIL  Owner                                                       /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Agentless VM Scan                                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender CSPM Storage Scanner Operator                      /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender For Container Registries Operator                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Kubernetes API Access                              /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender API Security                                       /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Serverless Scanner                                 /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Sensitive Data Discovery                           /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender for Storage Scanner Operator                       /subscriptions/REDACTED-ID
+REDACTED-ID                       EventGrid Contributor                                       /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender For Container Registries Operator                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender for Storage Data Scanner                           /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Kubernetes API Access                              /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Containers Sensor                                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Kubernetes Agent Subscription Level Operator                /subscriptions/REDACTED-ID
+REDACTED-ID                       Managed Identity Federated Identity Credential Contributor  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Registry Access                                    /subscriptions/REDACTED-ID
+REDACTED-ID                       Storage Blob Data Reader                                    /subscriptions/REDACTED-ID
+REDACTED-ID                       AI Model Scanner Operator                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Virtual Machine Contributor                                 /subscriptions/REDACTED-ID
+REDACTED-ID                       Managed Identity Operator                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Log Analytics Contributor                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Kubernetes Extension Contributor                            /subscriptions/REDACTED-ID
+REDACTED-ID                       Azure Kubernetes Service Contributor Role                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Containers Sensor                                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Kubernetes Agent Operator                          /subscriptions/REDACTED-ID
+REDACTED-ID                       Kubernetes Extension Contributor                            /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Containers Sensor                                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Azure Kubernetes Service Contributor Role                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Log Analytics Contributor                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Log Analytics Contributor                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Kubernetes Agent Operator                          /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Containers Sensor                                  /subscriptions/REDACTED-ID
+REDACTED-ID                       Defender Kubernetes Agent Operator                          /subscriptions/REDACTED-ID
+REDACTED-ID                       Kubernetes Extension Contributor                            /subscriptions/REDACTED-ID
+REDACTED-ID                       Log Analytics Contributor                                   /subscriptions/REDACTED-ID
+REDACTED-ID                       Azure Kubernetes Service Contributor Role                   /subscriptions/REDACTED-ID

@@ -1,0 +1,5 @@
+{
+  "httpsOnly": true,
+  "minTLS": "TLS1_0",
+  "publicBlobAllowed": true
+}
